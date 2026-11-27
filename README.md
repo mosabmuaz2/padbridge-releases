@@ -1,19 +1,23 @@
 <div align="center">
 
-<img src="assets/app_icon.png" alt="PadBridge Icon" width="112" height="112" />
+<img src="assets/app_icon.png" alt="PadBridge Icon" width="110" />
 
 # PadBridge
 
-**Ultra-Responsive Windows 11 Controller Bridge & Dual-Engine Remapper**  
-*DirectInput / WinMM → Virtual Xbox 360 & DualShock 4 (ViGEmBus)*
+**Ultra-low-latency Windows 10/11 controller bridge & 2.5D studio remapper for Xbox 360 and DualShock 4 emulation.**
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-0A84FF?style=for-the-badge)](https://github.com/mosabmuaz2/padbridge-releases/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-1E222B?style=for-the-badge)](https://github.com/mosabmuaz2/padbridge-releases/releases/latest)
-[![License](https://img.shields.io/badge/License-Personal%20Use%20Only%20%E2%80%A2%20All%20Rights%20Reserved-FF453A?style=for-the-badge)](#license--usage-terms-personal-use-only--all-rights-reserved)
+[![Platform: Windows 10 / 11 (x64)](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0A84FF?style=flat-square)](../../releases/latest)
+[![Background CPU: < 1% (Ghost Mode)](https://img.shields.io/badge/Background%20CPU-%3C%201%25%20(Ghost%20Mode)-30D158?style=flat-square)](#feature-highlights)
+[![Languages: EN • AR • DE • FR • ES](https://img.shields.io/badge/Languages-EN%20%E2%80%A2%20AR%20%E2%80%A2%20DE%20%E2%80%A2%20FR%20%E2%80%A2%20ES-5E5CE6?style=flat-square)](#feature-highlights)
+[![License: Personal Use Only](https://img.shields.io/badge/License-Personal%20Use%20Only-FF453A?style=flat-square)](#license--terms)
 
 <br />
 
-<img src="assets/showcase_main.png" alt="PadBridge Main Studio View" width="880" />
+[![Download Latest Release (PadBridge.exe)](https://img.shields.io/badge/%E2%AC%87%20Download%20Latest%20Release%20(PadBridge.exe)-v1.0.0%20%E2%80%A2%20Standalone%20x64-0A84FF?style=for-the-badge)](../../releases/latest)
+
+<p>
+  <a href="../../releases/latest"><strong>Download Latest Release (<code>PadBridge.exe</code>)</strong></a> — Standalone single-file Windows x64 executable (no .NET install required)
+</p>
 
 </div>
 
@@ -21,63 +25,59 @@
 
 ## Visual Showcase
 
-| Calibration, Deadzones & Response Curves | Engine, ViGEmBus, HidHide & Performance |
-| :---: | :---: |
-| <img src="assets/showcase_calibration.png" alt="PadBridge Calibration View" width="430" /> | <img src="assets/showcase_settings.png" alt="PadBridge Engine & Performance Settings" width="430" /> |
+<div align="center">
+
+<img src="assets/preview-main.png" alt="PadBridge Main Studio Window" width="880" />
+<p><em><strong>Main Studio View:</strong> Interactive 2.5D controller canvas, live analog &amp; button telemetry panel, and quick-action bottom toolbar.</em></p>
+
+<br />
+
+<img src="assets/preview-settings.png" alt="PadBridge Settings Sheet" width="880" />
+<p><em><strong>Settings Sheet:</strong> Streamlined 4-tab layout (General, Engine, Experience, Profiles) with instant 5-language switching.</em></p>
+
+</div>
 
 ---
 
-## Key Highlights
+## Feature Highlights
 
-- **Ultra-Low-Latency Controller Bridging (`DirectInput` / `WinMM` → `ViGEmBus`)**  
-  Bridges DualShock 4, DualSense, generic USB/Bluetooth gamepads, and DirectInput controllers into a native virtual **Xbox 360 (`XInput`)** or **DualShock 4** controller with configurable polling up to **500 Hz**.
-- **Dual-Mode Engine: Studio Mode vs. Ghost Mode (`< 1%` Background CPU)**  
-  - **Studio Mode** delivers a 60 FPS interactive vector canvas, real-time input telemetry, and smooth spring-driven animations while the window is focused.
-  - **Ghost Mode** activates automatically when minimized or hidden to the system tray — completely suspending UI rendering and timers while keeping the background input bridge running at `< 1%` CPU.
-- **2.5D Cinematic Camera Rig & Interactive Auto-Configure Wizard**  
-  Click any vector button on the controller canvas to bind immediately, or run the 25-step **Auto-Configure Wizard** featuring dynamic 2.5D camera pan/tilt/zoom and directional stick arrows (`←`, `→`, `↑`, `↓`).
-- **Dedicated PS4 Touchpad Click Mapping**  
-  Includes a dedicated interactive **Touchpad** surface on the PlayStation layout with full click remapping and DS4 virtual output support.
-- **RGB Lightbar, Dual-Motor Rumble & Controller Audio Control**  
-  Customize DualShock 4 / DualSense RGB Lightbar presets, test physical rumble feedback, and manage controller speaker/microphone volume and mute states directly from the Calibration sheet.
-- **Warm Musical UI Sounds & Tactile Controller Haptics**  
-  Subtle synthesized polyphonic UI audio cues paired with synchronized micro-haptic pulses on your connected controller (with instant top-bar mute toggle).
-- **Native 5-Language Support (`AR`, `EN`, `DE`, `FR`, `ES`)**  
-  Instant live language switching between **Arabic (RTL)**, **English**, **German**, **French**, and **Spanish** with zero restart required.
-- **Built-In `HidHide` Integration (Double-Input Prevention)**  
-  Automatically hides the underlying physical controller from games so titles only see the clean virtual ViGEmBus controller, and safely unhides all devices on exit.
+| Feature | Description |
+| :--- | :--- |
+| **Zero-Lag Bridging** | Bridges `DirectInput` / `WinMM` controllers directly to a virtual **Xbox 360** or **DualShock 4** via **ViGEmBus** with configurable polling up to **500 Hz**. |
+| **Studio & Ghost Mode** | Smooth **60 FPS** 2.5D cinematic camera while open; automatically drops to **`< 1% CPU`** & **`0% GPU`** when minimized to the system tray. |
+| **Cinematic Auto-Configure** | Guided 2.5D camera zoom, directional stick arrows (`←`, `→`, `↑`, `↓`), click-any-button binding, and native **PS4 Touchpad** click-for-map support. |
+| **RGB Lightbar, Rumble & Warm Audio** | Custom DualShock 4 / DualSense RGB Lightbar colors (plus dynamic battery color mode), dual-motor Force Feedback, and soft musical UI feedback. |
+| **5 Built-In Languages** | Instant live switching between **English**, **Arabic (RTL)**, **German**, **French**, and **Spanish** with zero restart required. |
+| **Double-Input Protection** | Built-in **`HidHide`** integration to cloak physical gamepads from games alongside strict ghost-device filtering. |
 
 ---
 
-## How to Download & Run (`PadBridge.exe`)
+## Quick Start
 
-### 1. Download the Standalone Executable
-1. Go to the [**Latest GitHub Release (`v1.0.0`)**](https://github.com/mosabmuaz2/padbridge-releases/releases/latest).
-2. Under **Assets**, download **`PadBridge.exe`** (self-contained single-file Windows `x64` executable — no `.NET` installation required).
+1. **Download `PadBridge.exe`** from the [**Latest Release**](../../releases/latest) page (portable single-file executable).
+2. **Install ViGEmBus** from the [**official ViGEmBus Releases**](https://github.com/nefarius/ViGEmBus/releases/latest) (`ViGEmBus_1.22.0_x64_x86_arm64.exe`) so Windows can create virtual Xbox 360 and DualShock 4 controllers.
+3. **Run `PadBridge.exe`**, connect your controller via USB or Bluetooth, and start playing.
 
-### 2. Install ViGEmBus Driver (Required for Virtual Controller Output)
-- PadBridge uses the **ViGEmBus** kernel driver to emulate virtual Xbox 360 and DualShock 4 controllers.
-- If **ViGEmBus** is not yet installed on your PC, download and install `ViGEmBus_1.22.0_x64_x86_arm64.exe` from the [official ViGEmBus Releases page](https://github.com/nefarius/ViGEmBus/releases/latest).
-- *(Optional)* To prevent double-input in games, install [HidHide](https://github.com/nefarius/HidHide/releases/latest) and enable it in **Settings → Engine & Performance**.
+<details>
+<summary><strong>Windows SmartScreen Notice (First Launch)</strong></summary>
 
-### 3. First Launch & Windows SmartScreen Notice
-Because `PadBridge.exe` is an independent personal-use binary release, Windows Defender SmartScreen may show an *"unrecognized app"* prompt on first launch:
-1. Click **More info** (`مزيد من المعلومات`) on the SmartScreen dialog.
-2. Click **Run anyway** (`التشغيل على أي حال`).
+<br />
+
+Because `PadBridge.exe` is distributed as an independent standalone binary, Windows Defender SmartScreen may display an *"Windows protected your PC"* prompt on first launch:
+
+1. Click **More info** on the SmartScreen dialog.
+2. Click **Run anyway** to launch PadBridge.
+
+</details>
 
 ---
 
-## License & Usage Terms (Personal Use Only — All Rights Reserved)
+## License & Terms
 
+**All Rights Reserved — Personal Non-Commercial Use Only**  
 **Copyright © 2026 Mosab Hamad El-Nil Muhamad. All Rights Reserved.**
 
-**PadBridge** is proprietary software released under a **Personal-Use-Only / No-Commercial-Sale / No-Redistribution License** ([`LICENSE`](LICENSE)):
+- **Free for Personal & Portable Use:** You may freely download and run `PadBridge.exe` for your own personal, non-commercial use on personal and portable Windows PCs that you own or control.
+- **Strictly Prohibited:** Commercial sale, rental, bundling, redistribution, mirroring, re-hosting of `PadBridge.exe` or its assets on third-party sites/stores, or creating modified/derivative distributions is strictly prohibited without prior written permission from the copyright holder.
 
-- **Permitted Use:** Free **personal, non-commercial use** on personal and portable Windows devices owned or controlled by you.
-- **Strictly Prohibited Without Prior Written Permission:**
-  - Selling, renting, leasing, sublicensing, or charging any fee for PadBridge;
-  - Using PadBridge for any commercial, business, or revenue-generating purpose;
-  - Redistributing, re-hosting, mirroring, or uploading `PadBridge.exe` or its assets to third-party websites, download portals, software directories, or marketplaces;
-  - Creating or distributing modified builds, unauthorized derivatives, or competing distributions.
-
-See [`LICENSE`](LICENSE) for full legal terms.
+See [`LICENSE`](LICENSE) for complete legal terms.
